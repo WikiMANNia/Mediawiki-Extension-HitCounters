@@ -1,10 +1,10 @@
 # HitCounters
 
-Die Pflege dieses Forks der MediaWiki-Erweiterung [HitCounters](https://wikimannia.org/mediawiki.org/Extension-CountingMarker.html) wird von WikiMANNia verwaltet.
+Die Pflege dieses Forks der MediaWiki-Erweiterung [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters_(Fork).html) wird von WikiMANNia verwaltet.
 
-The maintenance of this fork of the MediaWiki extension [HitCounters](https://wikimannia.org/mediawiki.org/Extension-CountingMarker.html) is managed by WikiMANNia.
+The maintenance of this fork of the MediaWiki extension [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters_(Fork).html) is managed by WikiMANNia.
 
-El mantenimiento de esta bifurcación de la extensión de MediaWiki [HitCounters](https://wikimannia.org/mediawiki.org/Extension-CountingMarker.html) está gestionado por WikiMANNia.
+El mantenimiento de esta bifurcación de la extensión de MediaWiki [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters_(Fork).html) está gestionado por WikiMANNia.
 
 ## Configuration
 
