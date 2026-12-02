@@ -1,10 +1,10 @@
 # HitCounters
 
-Die Pflege dieses Forks der MediaWiki-Erweiterung [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters_(Fork).html) wird von WikiMANNia verwaltet.
+Die Pflege dieses Forks der MediaWiki-Erweiterung [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters/de.html) wird von WikiMANNia verwaltet.
 
 The maintenance of this fork of the MediaWiki extension [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters_(Fork).html) is managed by WikiMANNia.
 
-El mantenimiento de esta bifurcación de la extensión de MediaWiki [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters_(Fork).html) está gestionado por WikiMANNia.
+El mantenimiento de esta bifurcación de la extensión de MediaWiki [HitCounters](https://wikimannia.org/mediawiki.org/Extension-HitCounters/es.html) está gestionado por WikiMANNia.
 
 ## Configuration
 
@@ -106,11 +106,13 @@ Add global variable `$wgNumberOfMostViewedPages`
 
 v0.4.0
 
-Refactoring: Add file `HitCountersDBConnect.php` and class `DBConnect`
+- Refactoring: Add file `HitCountersDBConnect.php` and class `DBConnect`
+- Code cleanup: The tables `drop_field.sql`, `initial_count.sql`, and `rename_table`, which were used for the transition from MW 1.24 to MW 1.25, have been removed. This legacy code is no longer needed in the REL1_35 development branch.
 
 v0.4.1
 
-Code Review.
+- Code review
+- Add function `getTransactionRoundRequirement`
 
 v0.5.0
 
@@ -161,6 +163,7 @@ v0.6.0
 
 v0.6.1
 
+- Compatibility with REL1_44
 - The extension crashed if namespaces were not defined correctly in ´LocalSettings.php´. This has been fixed.
 
 v0.6.2
@@ -169,7 +172,7 @@ v0.6.2
 
 v0.7.0
 
-- Compatibility issues
+- Compatibility with REL1_45
 
 v0.7.1
 
@@ -181,7 +184,7 @@ v0.7.2
 
 ## Compatibility
 
-This extension works from REL1_38 and has been tested up to MediaWiki versions `1.38`, `1.39.17`, `1.41.2`, `1.42.3`, `1.43.9`, `1.44.2`, `1.45.9`, and `1.47.0-alpha`.
+This extension works from REL1_43 and has been tested up to MediaWiki versions `1.43.11`, `1.44.2`, `1.45.7`, and `1.47.0-beta`.
 
 ## Background
 
